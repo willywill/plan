@@ -1,0 +1,7 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": ["src/router.tsx", "src/routes/**/*.tsx", "vite.config.ts"],
+  "ignoreDependencies": ["entities"],
+  "project": ["src/**/*.{ts,tsx}"],
+  "vite": false
+}
